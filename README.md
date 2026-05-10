@@ -9,7 +9,7 @@
 
 ## What This Is
 
-When a competitor launches a feature (like CBA's passport NFC onboarding), you need answers fast:
+When a competitor launches a feature, you need answers fast:
 - What's the customer impact?
 - Is this a regulatory risk or opportunity?
 - Should we match it, differentiate, or ignore?
@@ -41,7 +41,7 @@ When a competitor launches a feature (like CBA's passport NFC onboarding), you n
 - Done in 10 minutes
 
 ### Option 3: Full Case Study (Most Thorough)
-- Read `case-studies/cba-passport-nfc.md`
+- Read `case-studies`
 - Understand the framework in action
 - Adapt to your feature
 - Done in 30 minutes
@@ -73,8 +73,8 @@ competitor-analyzer/
 ├── tools/
 │   └── analyzer.jsx (interactive React form for generating prompts)
 └── case-studies/
-    ├── cba-passport-nfc.md (Commonwealth Bank passport NFC analysis example)
-    └── TEMPLATE.md (template for adding your own case studies)
+    ├── TEMPLATE.md (template for adding your own case studies)
+    
 ```
 
 ## Use Cases
@@ -97,19 +97,6 @@ competitor-analyzer/
 - Study the framework to understand multi-dimensional analysis
 - Read case studies to see strategic thinking in action
 
-## Example: CBA Passport NFC Analysis
-
-**Feature:** Commonwealth Bank's passport NFC onboarding (launched January 2026)
-
-**Analysis includes:**
-- ✅ How NFC + biometric + liveness detection works
-- ✅ Customer experience impact (estimated 5-15% conversion lift)
-- ✅ Regulatory implications (APRA CPS 234, AUSTRAC, data retention)
-- ✅ Competitive threat assessment (ANZ vs. CBA positioning)
-- ✅ Strategic response options (5 specific alternatives)
-- ✅ 90-day action plan (go/no-go decision framework)
-
-**Full analysis:** See `case-studies/cba-passport-nfc.md`
 
 ## Key Insights
 
@@ -153,7 +140,7 @@ One framework + customization beats ad-hoc analysis every time.
 
 ### Deep Dive:
 ```bash
-1. Read case-studies/cba-passport-nfc.md
+1. Read case-studies
 2. Understand the 8 dimensions in action
 3. Adapt to your feature
 4. Submit your analysis
@@ -226,7 +213,7 @@ See `LICENSE` file for details.
 ## Next Steps
 
 1. **Try it now:** Copy `FRAMEWORK.md` → paste into Claude
-2. **Read the example:** Open `case-studies/cba-passport-nfc.md`
+2. **Read the example:** Open `case-studies`
 3. **Use the form:** Open `tools/analyzer.jsx` in Claude Code
 4. **Share your analysis:** Submit a PR with your case study
 
